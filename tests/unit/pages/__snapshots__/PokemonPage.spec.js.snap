@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PokemonPage debe de de hacer match con el snapshote cuando cargan los pokemons 1`] = `
+<!-- si no tenemos un pokemon -->
+<!-- si tenemos un pokemon -->
+<div>
+  <h1>¿Quién es este pokémon?</h1><!-- : es igual a hacer v-bind -->
+  <!-- Los atributos los podemos definir como show-pokemon en lugar de showPokemon -->
+  <pokemon-picture-stub pokemonid="5" showpokemon="false"></pokemon-picture-stub>
+  <pokemon-options-stub pokemons="[object Object],[object Object],[object Object],[object Object]"></pokemon-options-stub>
+  <!--v-if-->
+</div>
+`;
+
+exports[`PokemonPage debe de hacer match con el snapshot 1`] = `
+<!-- si no tenemos un pokemon -->
+<h1>Espere por favor...</h1>
+`;
